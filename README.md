@@ -180,28 +180,6 @@ n_recommendations = st.slider("Number of Recommendations", 5, 20, 10)
 - joblib
 - scipy
 
-## Future Enhancements
-
-- [ ] Deep learning models (Neural Collaborative Filtering)
-- [ ] Matrix factorization (SVD, NMF)
-- [ ] Real-time rating updates
-- [ ] User authentication
-- [ ] Movie poster images
-- [ ] Rating prediction API
-- [ ] A/B testing different algorithms
-
-## Contributing
-
-Contributions are welcome! Feel free to:
-- Add more sophisticated algorithms
-- Improve the UI/UX
-- Add more evaluation metrics
-- Expand the dataset
-- Fix bugs or optimize code
-
-## License
-
-MIT License
 
 ## Author
 
